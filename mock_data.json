@@ -1,0 +1,56 @@
+{
+    "patients": [
+      {"iin": "850115300001", "full_name": "Ахметов Азамат Ахметович", "phone": "+7 701 111 22 33"},
+      {"iin": "920520400002", "full_name": "Оспанова Айгерим Сериковна", "phone": "+7 702 222 33 44"},
+      {"iin": "780310300123", "full_name": "Иванов Иван Петрович", "phone": "+7 777 555 66 77"},
+      {"iin": "950812400555", "full_name": "Кузнецова Елена Викторовна", "phone": "+7 705 444 11 22"},
+      {"iin": "881201300999", "full_name": "Смаков Берик Канатович", "phone": "+7 707 888 99 00"},
+      {"iin": "990101500777", "full_name": "Нурахметова Динара Саятовна", "phone": "+7 747 123 45 67"},
+      {"iin": "820615300444", "full_name": "Ким Алексей Владимирович", "phone": "+7 700 999 00 11"},
+      {"iin": "910425400222", "full_name": "Байжанова Малика Ерлановна", "phone": "+7 708 333 44 55"},
+      {"iin": "750911300888", "full_name": "Сидоров Олег Николаевич", "phone": "+7 771 666 77 88"},
+      {"iin": "941120400111", "full_name": "Алиева Зарина Муратовна", "phone": "+7 702 555 44 33"}
+    ],
+    "doctors": [
+      {
+        "username": "doc_terapevt",
+        "password": "docpassword123",
+        "first_name": "Алия",
+        "last_name": "Смагулова",
+        "specialty": "Терапевт"
+      },
+      {
+        "username": "doc_hirurg",
+        "password": "docpassword456",
+        "first_name": "Арман",
+        "last_name": "Есенбаев",
+        "specialty": "Хирург"
+      },
+      {
+        "username": "doc_pediatr",
+        "password": "docpassword789",
+        "first_name": "Светлана",
+        "last_name": "Иванова",
+        "specialty": "Педиатр"
+      },
+      {
+        "username": "doc_lor",
+        "password": "docpassword000",
+        "first_name": "Кайрат",
+        "last_name": "Умаров",
+        "specialty": "Оториноларинголог"
+      }
+    ],
+    "appointments": [
+      {"patient_iin": "850115300001", "doctor_username": "doc_terapevt", "date_time": "2026-05-10T09:00:00Z", "status": "completed", "notes": "Осмотр пройден."},
+      {"patient_iin": "920520400002", "doctor_username": "doc_hirurg", "date_time": "2026-05-12T10:30:00Z", "status": "pending", "notes": "Консультация перед операцией."},
+      {"patient_iin": "780310300123", "doctor_username": "doc_pediatr", "date_time": "2026-05-13T14:00:00Z", "status": "completed", "notes": "Плановая прививка."},
+      {"patient_iin": "950812400555", "doctor_username": "doc_lor", "date_time": "2026-05-14T11:15:00Z", "status": "cancelled", "notes": "Пациент не пришел."},
+      {"patient_iin": "881201300999", "doctor_username": "doc_terapevt", "date_time": "2026-05-15T09:45:00Z", "status": "pending", "notes": "Жалобы на кашель."},
+      {"patient_iin": "990101500777", "doctor_username": "doc_hirurg", "date_time": "2026-05-16T16:00:00Z", "status": "completed", "notes": "Снятие швов."},
+      {"patient_iin": "820615300444", "doctor_username": "doc_pediatr", "date_time": "2026-05-17T08:30:00Z", "status": "pending", "notes": "Осмотр новорожденного."},
+      {"patient_iin": "910425400222", "doctor_username": "doc_lor", "date_time": "2026-05-18T12:00:00Z", "status": "completed", "notes": "Проверка слуха."},
+      {"patient_iin": "750911300888", "doctor_username": "doc_terapevt", "date_time": "2026-05-19T10:00:00Z", "status": "cancelled", "notes": "Отмена по инициативе клиники."},
+      {"patient_iin": "941120400111", "doctor_username": "doc_hirurg", "date_time": "2026-05-20T15:30:00Z", "status": "pending", "notes": "Повторный осмотр."}
+    ]
+  }
